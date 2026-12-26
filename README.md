@@ -27,12 +27,12 @@ Issue assignees - Passed as a formatted multi-line string using the | character.
 The issue object as a JSON string
 
 ```yaml
-uses: bramiller1989/issue-action@v1
+uses: thisisbramiller/open-issue@v1
 with:
   token: ${{ secrets.GITHUB_TOKEN }}
   title: Some Issue Title
   body: Some Issue Body
   assignees: |
     bramiller
-    bramiller1989
+    thisisbramiller
 ```
