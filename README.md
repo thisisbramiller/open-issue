@@ -33,6 +33,5 @@ with:
   title: Some Issue Title
   body: Some Issue Body
   assignees: |
-    bramiller
     thisisbramiller
 ```
